@@ -54,7 +54,13 @@ maintainer: Ilya-kukhar
 
 | ID | Name | Kind | Summary | Status |
 |----|------|------|---------|--------|
-| — | — | — | Пусто — заполняется по мере экстракции | — |
+| MP.ENTITY.001 | Посылка | PARCEL | Физический объект с FSM состояний, сценариями (M1/M2, SP/PP/PA/AA/AP) и SLA | draft |
+| MP.ENTITY.002 | Узел сети | NODE | Точка в логистической сети (склад, хаб, ПВЗ, аэропорт), зоны 1/2 | draft |
+| MP.ENTITY.003 | SLA-контракт | SLA | Допустимое время доставки и правила breach | draft |
+| MP.ENTITY.004 | Участник доставки | ACTOR | Оператор, диспетчер, курьер — с детализацией AS IS процесса | draft |
+| MP.ENTITY.005 | Маршрутный лист | ROUTE_SHEET | Группа посылок на курьера; связь Админки ПВЗ ↔ Coube | draft |
+| MP.ENTITY.006 | Трекинговое событие | TRACKING_EVENT | Checkpoint: статус + актор + узел + время + комментарий (To Be BRD) | draft |
+| MP.ENTITY.007 | Заказ маркетплейса | ORDER | B2C-заказ: WMS-цикл (сборка→упаковка→отгрузка) → посылка TeezPost | draft |
 
 ## Upstream dependencies
 
