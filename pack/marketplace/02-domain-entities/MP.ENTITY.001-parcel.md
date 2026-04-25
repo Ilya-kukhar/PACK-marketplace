@@ -12,7 +12,7 @@ trust:
   R: 1.0
 epistemic_stage: established
 sources:
-  - AS IS БП доставки курьером тизпост через coube.kz.md
+  - AS IS БП доставки курьером тизпост через lm-app.kz.md
   - все сценарии доставки для маркетплейса Teez и логистики TeezPost.md
 related:
   - MP.ENTITY.002
